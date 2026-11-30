@@ -32,7 +32,7 @@ You need Rust 1.70 or newer. On Kali / Debian / Ubuntu: `sudo apt install cargo`
 Anywhere else: <https://rustup.rs>.
 
 ```bash
-git clone https://github.com/<your-username>/roezfetchrs.git
+git clone https://github.com/hamz-dev69/roezfetchrs.git
 cd roezfetchrs
 cargo build --release
 sudo install -m 755 target/release/roezfetchrs /usr/local/bin/roezfetchrs
