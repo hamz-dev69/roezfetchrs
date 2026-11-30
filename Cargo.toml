@@ -1,0 +1,22 @@
+[package]
+name = "roezfetchrs"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "ROEZFETCHRS - personalized terminal identity and system dashboard"
+license = "MIT"
+readme = "README.md"
+keywords = ["neofetch", "terminal", "ascii", "system-info"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "roezfetchrs"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

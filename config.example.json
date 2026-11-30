@@ -1,0 +1,10 @@
+{
+    "username": "ROEZ",
+    "color_mode": "gradient",
+    "solid_color": "cyan",
+    "gradient_colors": ["purple", "pink"],
+    "greeting": "auto",
+    "show_ascii": true,
+    "show_system_info": true,
+    "layout": "compact"
+}

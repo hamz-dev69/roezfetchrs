@@ -1,0 +1,12 @@
+# Build output
+/target/
+
+# Personal configuration (use config.example.json as the template)
+config.json
+config.json.tmp
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
